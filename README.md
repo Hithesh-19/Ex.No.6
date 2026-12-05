@@ -3,9 +3,8 @@
 
 ## TITLE: AI-ASSISTED PROGRAMMING AND DEBUGGING
 
-**DATE:** __________
-
-**REGISTER NO:** __________
+**DATE:** 05-12-2026
+**REGISTER NO:** 212225040129
 
 ## AIM
 
